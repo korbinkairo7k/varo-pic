@@ -39,3 +39,9 @@ Paths below are relative to `public/images/`. Each asset also has a `-600.jpg` v
 For provenance, each local asset was downloaded from `https://images.pexels.com/photos/PHOTO_ID/pexels-photo-PHOTO_ID.jpeg?auto=compress&cs=tinysrgb&w=WIDTH&q=QUALITY`, using the photo ID in the linked source page. No external runtime image dependency is needed.
 
 Team portraits: five original photographs supplied by the user, stored as team-member-1.jpg through team-member-5.jpg.
+
+## Service model backgrounds (24 November 2026)
+- service-industries.jpg: Diego F. Parra, https://www.pexels.com/photo/aerial-view-of-containers-and-machinery-in-a-port-24244232/
+- service-business-scales.jpg: Mathias Reding, https://www.pexels.com/photo/skyscrapers-in-center-of-city-4571485/
+- service-contact.jpg: Edmond Dantès, https://www.pexels.com/photo/people-on-a-business-meeting-4346901/
+All three are served locally and used as decorative backgrounds with a protective text overlay.
